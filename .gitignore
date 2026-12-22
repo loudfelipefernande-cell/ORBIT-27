@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+.DS_Store
+/uploads/*
+!/uploads/.gitkeep
+/videos/*.mp4
+!/videos/pixverse-1797897256289-aa6d39.mp4
